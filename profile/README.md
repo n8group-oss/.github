@@ -13,7 +13,9 @@ Moving to GitHub? Start with a small pilot. Choose a repository with active pull
 | [Bitbucket to GitHub](https://shyftport.dev/en/bitbucket-to-github-migration?utm_source=github&utm_medium=profile&utm_campaign=bitbucket) | Verify reviewer and author mappings | [bb2gh](https://github.com/n8group-oss/bb2gh) |
 | [Azure DevOps to Azure DevOps](https://shyftport.dev/en/ado-to-ado-migration?utm_source=github&utm_medium=profile&utm_campaign=ado2ado) | Check work item revisions and links | [Watch the walkthrough](https://www.youtube.com/watch?v=xsUBhx_xkqo) |
 
-**[Run the free GitLab migration readiness Action](https://github.com/marketplace/actions/shyftport-gitlab-migration-readiness)** to turn a discovery CSV into a Markdown report on repository sizes, Git LFS and missing data. No GitLab token is needed to analyze the file.
+## Check repository sizes before your pilot
+
+Run the [free GitHub Action](https://github.com/marketplace/actions/shyftport-gitlab-migration-readiness) or the [Python CLI](https://github.com/n8group-oss/shyftport-migration-readiness#run-locally) against an Azure DevOps Services organization, GitLab.com group or Bitbucket Cloud workspace. The report counts repositories at or above 1 GiB and flags missing sizes. You can also analyze a GitLab CSV offline.
 
 ## What changes during the move?
 
