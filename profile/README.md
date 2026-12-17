@@ -13,6 +13,8 @@ Moving to GitHub? Start with a small pilot. Choose a repository with active pull
 | [Bitbucket to GitHub](https://shyftport.dev/en/bitbucket-to-github-migration?utm_source=github&utm_medium=profile&utm_campaign=bitbucket) | Verify reviewer and author mappings | [bb2gh](https://github.com/n8group-oss/bb2gh) |
 | [Azure DevOps to Azure DevOps](https://shyftport.dev/en/ado-to-ado-migration?utm_source=github&utm_medium=profile&utm_campaign=ado2ado) | Check work item revisions and links | [Watch the walkthrough](https://www.youtube.com/watch?v=xsUBhx_xkqo) |
 
+**[Run the free GitLab migration readiness Action](https://github.com/n8group-oss/shyftport-migration-readiness)** to turn a discovery CSV into a Markdown report on repository sizes, Git LFS and missing data. No GitLab token is needed to analyze the file.
+
 ## What changes during the move?
 
 Shyftport supports continuous repository synchronization while teams keep working. Capture a baseline with [gh-audit](https://github.com/n8group-oss/gh-audit) and compare team access, repositories and workflows in GitHub after the pilot.
